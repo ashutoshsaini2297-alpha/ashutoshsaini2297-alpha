@@ -1,8 +1,3 @@
-# Status
+# Portfolio status
 
-Prepared as a starter on 2026-12-10.
-
-Project: ashutoshsaini2297-alpha
-Course segment: Profile
-
-Do not describe this repository as fully tested or deployed until the corresponding work has actually been completed.
+This profile indexes the repositories currently visible in the connected account. Project READMEs describe the scope and evidence available. Some repositories contain protocols or frameworks awaiting experiments; do not interpret every repository as a completed or validated study.
