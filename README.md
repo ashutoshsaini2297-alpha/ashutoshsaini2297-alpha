@@ -4,23 +4,32 @@ MBA Healthcare Management | Chitkara Business School
 
 I am interested in healthcare operations, digital health, AI applications in hospital management and evidence-based decision-making. This portfolio documents practical learning projects from Prompt Engineering, AI & ML for Healthcare Managers.
 
-## Repositories currently available
+## Project portfolio
 
-| Repository | Academic focus | Current evidence |
+| Repository | Focus | Demonstration / evidence |
 |---|---|---|
-| [LLM comparison](https://github.com/ashutoshsaini2297-alpha/llm-comparison-hospital-questions) | Day 1: structured model comparison for hospital operations | Shared prompt, rubric and claim-verification protocol |
-| [Few-shot prompt makeover](https://github.com/ashutoshsaini2297-alpha/few-shot-prompt-makeover-healthcare) | Day 2: zero-shot/few-shot comparison | Fictional test cases and safety-focused evaluation method |
-| [CoT daycare chemotherapy case](https://github.com/ashutoshsaini2297-alpha/cot-business-case-daycare-chemo) | Day 2: operational feasibility | Business case, risk register and assumption template |
-| [Healthcare AI knowledge base](https://github.com/ashutoshsaini2297-alpha/healthcare-ai-knowledge-base) | Day 4: source-traceable knowledge base | Governance summaries, monitoring checklist and source register |
-| [AI what-not-to-do guide](https://github.com/ashutoshsaini2297-alpha/ai-what-not-to-do-guide) | Day 5: responsible AI use | Ten failure modes and risk review template |
-| [Hallucination Hunter](https://github.com/ashutoshsaini2297-alpha/hallucination-hunter-research-bot) | Day 5: research claim auditing | Claim audit protocol and audit log |
-| [AI research brief](https://github.com/ashutoshsaini2297-alpha/ai-research-brief-indian-healthcare) | Day 6: evidence-informed healthcare AI governance | Research brief and source matrix |
-| [Hospital AI capstone](https://github.com/ashutoshsaini2297-alpha/capstone-hospital-ai-assistant) | Day 6: retrieval-grounded admin assistant | Synthetic policy pack, runnable retrieval demo and test set |
-| [CSV-to-Word report generator](https://github.com/ashutoshsaini2297-alpha/healthcare-csv-word-report-generator) | Supplementary: healthcare data automation | Python report generator, synthetic dataset and tests |
-| [GitHub profile](https://github.com/ashutoshsaini2297-alpha) | Portfolio landing page | Project index |
+| [LLM comparison](https://github.com/ashutoshsaini2297-alpha/llm-comparison-hospital-questions) | Structured model comparison for hospital operations | Evaluation protocol, scorecard and claim-verification register |
+| [Zero-shot hospital operations prompts](https://github.com/ashutoshsaini2297-alpha/zero-shot-prompts-hospital-ops) | Zero-shot prompting | **Not currently present in this account's accessible repositories** |
+| [OPD help-desk chatbot](https://github.com/ashutoshsaini2297-alpha/opd-helpdesk-chatbot-gradio) | Multilingual OPD information | Gradio prototype and safety-boundary tests |
+| [Few-shot prompt makeover](https://github.com/ashutoshsaini2297-alpha/few-shot-prompt-makeover-healthcare) | Safer plain-language rewriting | Synthetic test set and evaluation-method checks |
+| [Day-care chemotherapy business case](https://github.com/ashutoshsaini2297-alpha/cot-business-case-daycare-chemo) | Operational feasibility | Assumption register, risk and decision framework |
+| [Patient feedback classifier](https://github.com/ashutoshsaini2297-alpha/patient-feedback-classifier-ai) | Feedback theme classification | Rule-based classifier and unit tests |
+| [Safe hospital AI red-team](https://github.com/ashutoshsaini2297-alpha/safe-hospital-ai-assistant-redteam) | Safety and adversarial prompts | Refusal/abstention gate and tests |
+| [Prior-authorisation agent blueprint](https://github.com/ashutoshsaini2297-alpha/prior-authorisation-agent-blueprint) | Administrative workflow design | Completeness gate and human-review routing tests |
+| [Persona bots red-team arena](https://github.com/ashutoshsaini2297-alpha/persona-bots-redteam-arena) | Role-based assistant testing | Role simulation and adversarial test cases |
+| [NotebookLM policy explainer](https://github.com/ashutoshsaini2297-alpha/notebooklm-hospital-policy-explainer) | Source-grounded policy explanation | Synthetic policy retrieval demo and abstention tests |
+| [Healthcare AI knowledge base](https://github.com/ashutoshsaini2297-alpha/healthcare-ai-knowledge-base) | Governance knowledge pack | Source register and artifact validation |
+| [Policy Buddy RAG chatbot](https://github.com/ashutoshsaini2297-alpha/policy-buddy-rag-chatbot) | Policy retrieval | Local synthetic-policy retrieval demo and tests |
+| [Perplexity research synthesis](https://github.com/ashutoshsaini2297-alpha/perplexity-research-synthesis-india-health) | Research source quality | Evidence-register validator and tests |
+| [AI what-not-to-do guide](https://github.com/ashutoshsaini2297-alpha/ai-what-not-to-do-guide) | Responsible AI use | Failure-mode guide and risk-register checks |
+| [Hallucination Hunter](https://github.com/ashutoshsaini2297-alpha/hallucination-hunter-research-bot) | Claim auditing | Claim-audit method and register checks |
+| [AI research brief](https://github.com/ashutoshsaini2297-alpha/ai-research-brief-indian-healthcare) | Healthcare AI governance | Literature-based brief and completeness checks |
+| [Hospital AI capstone](https://github.com/ashutoshsaini2297-alpha/capstone-hospital-ai-assistant) | Retrieval-grounded admin assistant | Synthetic policy pack, runnable demo and unit tests |
+| [Python healthcare data basics](https://github.com/ashutoshsaini2297-alpha/python-healthcare-data-basics) | Data handling fundamentals | Synthetic OPD dataset, pandas script and tests |
+| [CSV-to-Word report generator](https://github.com/ashutoshsaini2297-alpha/healthcare-csv-word-report-generator) | Healthcare data automation | Report generator, synthetic dataset and tests |
 
-## Portfolio integrity
-These repositories are learning artefacts at different stages. A protocol or starter is not the same as a completed experiment. Results are reported only after the work is run and reviewed. All included demonstration data are synthetic; no project is approved for clinical use.
+## Verification and responsible use
 
-## Responsible AI
-Important claims require source verification. Consequential decisions require accountable human review. Limitations, test conditions and data provenance should be documented.
+Python-based demonstrations include automated tests through GitHub Actions. A passing test suite verifies only the stated test cases; it does not establish clinical validity, production readiness or the truth of every research claim. Research and prompt-engineering repositories distinguish prepared evaluation methods from experiments that still require actual model runs and human review.
+
+All demonstration data are synthetic. No project is approved for clinical use. Do not upload patient identifiers, confidential hospital documents or API keys.
