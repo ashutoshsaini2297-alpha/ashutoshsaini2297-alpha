@@ -9,7 +9,7 @@ I am interested in healthcare operations, digital health, AI applications in hos
 | Repository | Focus | Demonstration / evidence |
 |---|---|---|
 | [LLM comparison](https://github.com/ashutoshsaini2297-alpha/llm-comparison-hospital-questions) | Structured model comparison for hospital operations | Evaluation protocol, scorecard and claim-verification register |
-| [Zero-shot hospital operations prompts](https://github.com/ashutoshsaini2297-alpha/zero-shot-prompts-hospital-ops) | Zero-shot prompting | **Not currently present in this account's accessible repositories** |
+| Zero-shot hospital operations prompts (repository not present in the accessible account) | Zero-shot prompting | **Not currently present in this account's accessible repositories** |
 | [OPD help-desk chatbot](https://github.com/ashutoshsaini2297-alpha/opd-helpdesk-chatbot-gradio) | Multilingual OPD information | Gradio prototype and safety-boundary tests |
 | [Few-shot prompt makeover](https://github.com/ashutoshsaini2297-alpha/few-shot-prompt-makeover-healthcare) | Safer plain-language rewriting | Synthetic test set and evaluation-method checks |
 | [Day-care chemotherapy business case](https://github.com/ashutoshsaini2297-alpha/cot-business-case-daycare-chemo) | Operational feasibility | Assumption register, risk and decision framework |
