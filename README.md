@@ -32,4 +32,4 @@ I am interested in healthcare operations, digital health, AI applications in hos
 
 Python-based demonstrations include automated tests through GitHub Actions. A passing test suite verifies only the stated test cases; it does not establish clinical validity, production readiness or the truth of every research claim. Research and prompt-engineering repositories distinguish prepared evaluation methods from experiments that still require actual model runs and human review.
 
-All demonstration data are synthetic. No project is approved for clinical use. Do not upload patient identifiers, confidential hospital documents or API keys.
+All demonstration data are synthetic. No project is approved for clinical use. No real patient data was used. uploaded material is devoid of: patient identifiers, confidential hospital documents or API keys as well.
